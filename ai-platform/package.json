@@ -1,0 +1,28 @@
+{
+  "name": "ai-platform",
+  "version": "1.0.0",
+  "description": "AI-Enabled Platform Architecture — scalable RESTful APIs powering AI-assisted enterprise workflows",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": ["ai", "openai", "rag", "agentic", "enterprise"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.73.0",
+    "uuid": "^10.0.0",
+    "zod": "^3.23.8",
+    "winston": "^3.14.0",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.4.0",
+    "lru-cache": "^11.0.0",
+    "p-retry": "^6.2.0"
+  },
+  "devDependencies": {}
+}
